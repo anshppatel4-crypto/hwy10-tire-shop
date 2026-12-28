@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hwy10tireshop.com/sitemap.xml
